@@ -8,3 +8,6 @@
 - меню напитков;
 - контакты и часы работы.
 [Открыть GitHub](https://github.com/elcuraze/dz-github-4-kulikov.git)
+
+## Снимок проекта
+![Главная страница репозитория](screenshots/home.png)
